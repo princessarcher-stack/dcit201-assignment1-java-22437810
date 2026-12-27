@@ -1,0 +1,19 @@
+// Name: Princess Archer | ID: 22437810 | Q2
+public class Trotro extends Vehicle {
+    private final String route;
+
+    public Trotro(String reg, int capacity, double baseFare, String route) {
+        super(reg, capacity, baseFare); // Calls parent constructor first
+        this.route = route;
+    }
+
+    @Override
+    public double calculateFare(double km) {
+        return baseFare + 0.80 * km; // Trotro uses 0.80 per km
+    }
+
+    @Override
+    public String getDetails() {
+        return super.getDetails() + " | Route: " + route;
+    }
+}
