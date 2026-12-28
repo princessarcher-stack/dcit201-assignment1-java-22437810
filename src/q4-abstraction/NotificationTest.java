@@ -1,9 +1,11 @@
 // Name: Princess Archer | ID: 22437810 | Q4
 public class NotificationTest {
     public static void main(String[] args) {
+        Notification n = new Notification("0241234567", "hi");
+
         NotificationService service = new NotificationService();
         String longSms = "A".repeat(175); // > 160 chars -> 2 parts (GHS 0.10)
-
+    
         service.add(new SmsNotification("0241234567", "Lab starts at 9am."));
         service.add(new SmsNotification("0241234567", longSms));
         service.add(new EmailNotification("student@ug.edu.gh", "Quiz results are out."));
